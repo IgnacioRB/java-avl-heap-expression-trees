@@ -1,0 +1,17 @@
+# Build outputs & archives
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.rar
+*.7z
+
+# IDE / OS artifacts
+.DS_Store
+Thumbs.db
+nbactions.xml
+.vscode/
+.idea/
+*.log
